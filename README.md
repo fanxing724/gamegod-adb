@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./docs/project-cover/cover.light.png">
+  <img src="./docs/project-cover/cover.png" alt="gamegod-adb 项目封面" width="100%">
+</picture>
+
 # 星游调度
 
 荣耀游戏模式助手，由番星制作。目标设备为荣耀 X50 / MagicOS 9（Android 15）。包名：`cn.fanxing.starplay`。
